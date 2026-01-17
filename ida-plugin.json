@@ -1,0 +1,35 @@
+{
+    "IDAMetadataDescriptorVersion": 1,
+    "plugin": {
+        "name": "ida-to-wstr",
+        "version": "1.0.0",
+        "entryPoint": "to_str.py",
+        "description": "Convert string variables to wchar_t arrays in IDA Pro's pseudocode view",
+        "license": "MIT",
+        "urls": {
+            "repository": "https://github.com/milankovo/ida-to-wstr"
+        },
+        "authors": [
+            {
+                "name": "Milankovo",
+                "email": "ida-to-wstr@noreply.github.com"
+            }
+        ],
+        "idaVersions": ">=9.0",
+        "platforms": [
+            "windows-x86_64",
+            "linux-x86_64",
+            "macos-x86_64",
+            "macos-aarch64"
+        ],
+        "categories": [
+            "decompilation",
+            "ui-ux-and-visualization"
+        ],
+        "keywords": [
+            "pseudocode",
+            "type-conversion",
+            "decompilation"
+        ]
+    }
+}
