@@ -2,7 +2,7 @@
     "IDAMetadataDescriptorVersion": 1,
     "plugin": {
         "name": "ida-to-wstr",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "entryPoint": "to_str.py",
         "description": "Convert string variables to wchar_t arrays in IDA Pro's pseudocode view",
         "license": "MIT",

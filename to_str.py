@@ -35,6 +35,8 @@ class ToWstrActionHandler(idaapi.action_handler_t):
         
         if not new_type.parse(decl):
             logger.error(f"Failed to parse type declaration: {decl}")
+            # t = idaapi.tinfo_t("typedef unsigned __int16 wchar_t;")
+            # t.save_type()
             return 0
         
         vu.set_lvar_type(lvar, new_type)
@@ -51,7 +53,7 @@ class ToWstrActionHandler(idaapi.action_handler_t):
 
 
 class IdaToWstrPlugin(idaapi.plugin_t):
-    flags = idaapi.PLUGIN_FIX | idaapi.PLUGIN_HIDE
+    flags = idaapi.PLUGIN_HIDE
     comment = "Convert string variables to wchar_t arrays in pseudocode view"
     help = "In the pseudocode view, select a string variable and use the 'Make wstr_t' action to convert it to a wchar_t array"
     wanted_name = "ida-to-wstr"
@@ -64,7 +66,7 @@ class IdaToWstrPlugin(idaapi.plugin_t):
         addon.name = "ida-to-wstr"
         addon.producer = "Milankovo"
         addon.url = "https://github.com/milankovo/ida-to-wstr"
-        addon.version = "1.0.0"
+        addon.version = "1.0.1"
         idaapi.register_addon(addon)
         
         if not idaapi.init_hexrays_plugin():
